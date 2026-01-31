@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Priyadharshini Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">Priyadharshini <span>Portfolio</span></h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+            <a href="https://github.com/priyaa0503" target="_blank">GitHub</a>
+        </li>
+        <li>
+            <a href="https://www.linkedin.com/in/priyadharshini-rajendran-120481340" target="_blank">LinkedIn</a>
+        </li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <div class="bg-animation"></div>
+
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1>Hello, I’m <span>Priyadharshini</span></h1>
+            <p>Aspiring Software Developer | UI & UX Designer | Leadership | Work Enthusiast</p>
+
+            <div class="buttons">
+                <button onclick="scrollToSection('contact')">Hire Me</button>
+
+                <a href="resume/Priyadharshini Resume 1.pdf" download class="btn-outline">
+                    Download Resume
+                </a>
+
+                <button class="btn-outline" onclick="previewResume()">Preview Resume</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Profile Image">
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+       I am a passionate and driven Software Developer with a strong interest in UI/UX design, backend development, and AI-powered applications. I enjoy building clean, user-friendly interfaces backed by reliable and scalable systems.
+
+I have hands-on experience in developing full-stack applications using technologies like HTML, CSS, JavaScript, React, and Spring Boot. My project work includes AI-based health systems, productivity tools, and security-focused applications such as deepfake detection.
+
+I am highly motivated, quick to learn, and persistent in solving problems. I actively participate in hackathons and practical projects, where I focus on transforming real-world problems into effective technical solutions. I am eager to grow as a developer and contribute meaningfully to innovative teams.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section bg">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Spring Boot</span>
+        <span>UI / UX Design</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Health AI System</h3>
+        <p>
+            AI-based health prediction and appointment management system
+            with intelligent recommendations.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Daily Activity Tracker</h3>
+        <p>
+            A productivity and fitness tracking web application to manage
+            daily tasks and healthy routines.
+        </p>
+    </div>
+    <div class="card">
+        <h3>Crop and Fertilizer Suggestion API</h3>
+        <p>Designed an Professionalistic and impressive application with clean UI & UX Design for provdiding an Crop and Fertilizer suggestion for the farmers in various techniques and also to monitor the crop production in which these everythingn is developed by Spring Boot</p>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section bg">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>Designed by Priyadharshini</p>
+    <br>
+    <p>LinkedIn | Instagram </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
