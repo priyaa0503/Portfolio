@@ -10,7 +10,6 @@ body {
     color: #333;
 }
 
-/* NAVBAR */
 nav {
     position: fixed;
     width: 100%;
@@ -35,7 +34,6 @@ nav a {
     text-decoration: none;
 }
 
-/* HERO WITH BACKGROUND IMAGE */
 .hero {
     min-height: 100vh;
     padding-top: 80px;
@@ -49,7 +47,6 @@ nav a {
     animation: bgZoom 20s ease forwards;
 }
 
-/* Slow zoom-out animation */
 @keyframes bgZoom {
     from {
         background-size: 130%;
@@ -59,7 +56,6 @@ nav a {
     }
 }
 
-/* HERO CONTENT */
 .hero-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -84,7 +80,6 @@ nav a {
     color: #e0e0e0;
 }
 
-/* BUTTONS */
 .buttons {
     display: flex;
     gap: 15px;
@@ -112,7 +107,6 @@ button {
     text-decoration: none;
 }
 
-/* HERO IMAGE */
 .hero-image img {
     width: 300px;
     border-radius: 50%;
@@ -126,7 +120,6 @@ button {
     100% { transform: translateY(0); }
 }
 
-/* SECTIONS */
 .section {
     padding: 80px 20px;
     max-width: 900px;
@@ -155,7 +148,6 @@ button {
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
 
-/* CONTACT */
 form {
     display: flex;
     flex-direction: column;
@@ -168,8 +160,6 @@ textarea {
     border-radius: 6px;
     border: 1px solid #ccc;
 }
-
-/* FOOTER */
 footer {
     background: #000;
     color: white;

@@ -4,6 +4,176 @@
     <meta charset="UTF-8">
     <title>Priyadharshini Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">Priyadharshini <span>Portfolio</span></h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <li>
+            <a href="https://github.com/priyaa0503" target="_blank">GitHub</a>
+        </li>
+
+        <li>
+            <a href="https://www.linkedin.com/in/priyadharshini-rajendran-120481340" target="_blank">LinkedIn</a>
+        </li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <div class="bg-animation"></div>
+
+    <div class="hero-container">
+
+        <div class="hero-text">
+            <h1>Hello, I’m <span>Priyadharshini</span></h1>
+
+            <p>
+                Aspiring Software Developer | UI/UX Designer | 
+                Passionate about building real-world solutions
+            </p>
+
+            <div class="buttons">
+
+                <button onclick="scrollToSection('contact')">
+                    Hire Me
+                </button>
+
+                <a href="resume/Priyadharshini R Resume.pdf" download class="btn-outline">
+                    Download Resume
+                </a>
+
+                <button class="btn-outline" onclick="scrollToSection('resume')">
+                    Preview Resume
+                </button>
+
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Profile Image">
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+
+    <p>
+        I am a passionate and driven Software Developer with strong interest in 
+        UI/UX design, backend development, and AI-powered applications.
+
+        I have hands-on experience building full-stack applications using 
+        HTML, CSS, JavaScript, React, and Spring Boot.
+
+        My projects include AI-based health systems, productivity tools, 
+        and security-focused applications like deepfake detection.
+
+        I am highly motivated, quick to learn, and focused on solving 
+        real-world problems with effective technical solutions.
+    </p>
+</section>
+
+<section id="skills" class="section bg">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Spring Boot</span>
+        <span>UI / UX Design</span>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Health AI System</h3>
+        <p>
+            AI-based health prediction and appointment system with 
+            intelligent recommendations.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Daily Activity Tracker</h3>
+        <p>
+            Productivity and fitness tracking web application to manage 
+            tasks and routines.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Crop & Fertilizer Suggestion API</h3>
+        <p>
+            Spring Boot-based application with clean UI/UX to help farmers 
+            with crop selection, fertilizer suggestions, and monitoring.
+        </p>
+    </div>
+</section>
+
+<section id="resume" class="section bg">
+    <h2>My Resume</h2>
+
+    <iframe 
+        src="resume/Priyadharshini R Resume.pdf" 
+        width="100%" 
+        height="600px">
+    </iframe>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>Designed by Priyadharshini</p>
+    <p>GitHub | LinkedIn</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Priyadharshini Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -37,7 +207,7 @@
             <div class="buttons">
                 <button onclick="scrollToSection('contact')">Hire Me</button>
 
-                <a href="resume/Priyadharshini Resume 1.pdf" download class="btn-outline">
+                <a href="resume/Priyadharshini R Resume.pdf" download class="btn-outline">
                     Download Resume
                 </a>
 
@@ -50,8 +220,6 @@
         </div>
     </div>
 </section>
-
-<!-- ABOUT -->
 <section id="about" class="section">
     <h2>About Me</h2>
     <p>
@@ -62,8 +230,6 @@ I have hands-on experience in developing full-stack applications using technolog
 I am highly motivated, quick to learn, and persistent in solving problems. I actively participate in hackathons and practical projects, where I focus on transforming real-world problems into effective technical solutions. I am eager to grow as a developer and contribute meaningfully to innovative teams.
     </p>
 </section>
-
-<!-- SKILLS -->
 <section id="skills" class="section bg">
     <h2>My Skills</h2>
     <div class="skills">
@@ -75,8 +241,6 @@ I am highly motivated, quick to learn, and persistent in solving problems. I act
         <span>UI / UX Design</span>
     </div>
 </section>
-
-<!-- PROJECTS -->
 <section id="projects" class="section">
     <h2>Projects</h2>
 
@@ -101,8 +265,6 @@ I am highly motivated, quick to learn, and persistent in solving problems. I act
 
     </div>
 </section>
-
-<!-- CONTACT -->
 <section id="contact" class="section bg">
     <h2>Contact Me</h2>
     <form>
@@ -121,4 +283,4 @@ I am highly motivated, quick to learn, and persistent in solving problems. I act
 
 <script src="script.js"></script>
 </body>
-</html>
+</html> -->
